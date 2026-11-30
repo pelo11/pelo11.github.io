@@ -1,5 +1,5 @@
 // ===== 1. MOBILE MENU =====
-// On small screens the nav links are hidden. Clicking ☰ toggles the "open" class.
+// On small screens the nav links are hidden. The menu button toggles the "open" class.
 const toggle = document.querySelector('.nav__toggle');
 const links = document.querySelector('.nav__links');
 
@@ -33,17 +33,3 @@ form.addEventListener('submit', (event) => {
   window.location.href =
     `mailto:${MY_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 });
-
-// ===== 4. SCROLL REVEAL =====
-// Cards fade in as they scroll into view. IntersectionObserver tells us
-// when an element becomes visible on screen.
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add('visible');
-      observer.unobserve(entry.target); // only animate once
-    }
-  });
-}, { threshold: 0.15 });
-
-document.querySelectorAll('.reveal').forEach(el => observer.observe(el));

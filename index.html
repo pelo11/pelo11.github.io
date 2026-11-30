@@ -4,19 +4,26 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Boipelo Pilane | Web Developer in Johannesburg</title>
-  <meta name="description" content="Fast, mobile-friendly websites for Johannesburg small businesses. Ready in 7 days, from R2,000.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <meta name="description" content="Fast, phone-first websites for Johannesburg small businesses. Live in 7 days, from R2,000.">
+  <!-- No web fonts or trackers: the device's own font loads instantly -->
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <a href="#services" class="skip-link">Skip to content</a>
+
+  <!-- Line icons (shapes from lucide.dev, ISC licence) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></symbol>
+    <symbol id="i-basket" viewBox="0 0 24 24"><path d="m15 11-1 9"/><path d="m19 11-4-7"/><path d="M2 11h20"/><path d="m3.5 11 1.6 7.4a2 2 0 0 0 2 1.6h9.8a2 2 0 0 0 2-1.6l1.7-7.4"/><path d="M4.5 15.5h15"/><path d="m5 11 4-7"/><path d="m9 11 1 9"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+  </svg>
 
   <!-- ===== NAVBAR ===== -->
   <header class="nav">
     <div class="container nav__inner">
       <a href="#top" class="nav__logo">Boipelo<span>.</span></a>
-      <button class="nav__toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <button class="nav__toggle" aria-label="Open menu" aria-expanded="false"><svg class="i" aria-hidden="true"><use href="#i-menu"/></svg></button>
       <nav class="nav__links">
         <a href="#services">Services</a>
         <a href="#work">Work</a>
@@ -31,18 +38,46 @@
     <!-- ===== HERO ===== -->
     <section class="hero">
       <div class="container hero__inner">
-        <p class="eyebrow">Web developer · Johannesburg</p>
-        <h1>Websites that bring your business <span class="highlight">more customers.</span></h1>
-        <p class="hero__sub">I build fast, mobile-friendly websites for Joburg small businesses, ready in 7 days and priced for local budgets.</p>
-        <div class="hero__cta">
-          <a href="#contact" class="btn">Get a free quote</a>
-          <a href="#work" class="btn btn--ghost">See my work</a>
+        <div>
+          <p class="eyebrow">Web developer · Johannesburg</p>
+          <h1>Websites for Joburg small businesses, live in 7 days</h1>
+          <p class="hero__sub">Built for phones first, with WhatsApp, maps and Google search set up. From R2,000, and I speak your language: English, Afrikaans or Setswana.</p>
+          <div class="hero__cta">
+            <a href="#contact" class="btn btn--light">Get a free quote</a>
+            <a href="#work" class="btn btn--ghost">See my work</a>
+          </div>
         </div>
-        <ul class="hero__badges">
-          <li>⚡ 7-day delivery</li>
-          <li>📱 Mobile-first</li>
-          <li>🗣️ English · Afrikaans · Setswana</li>
-        </ul>
+
+        <!-- The moment: a real project on a phone, built in code -->
+        <figure class="hero__phone">
+          <div class="phone" aria-hidden="true">
+            <div class="phone__screen wj">
+              <div class="wj__bar">
+                <span class="wj__logo"><b>WJ</b>Walker Juniors</span>
+                <span class="wj__basket"><svg class="i"><use href="#i-basket"/></svg><i>3</i></span>
+              </div>
+              <div class="wj__hero">
+                <div class="wj__search"><svg class="i"><use href="#i-search"/></svg>Search bread, sugar, airtime</div>
+                <p>Order online.<br>Collect in store.<br>Pay at the till.</p>
+                <span class="wj__btn">Start shopping</span>
+              </div>
+              <div class="wj__body">
+                <p class="wj__title">Everyday essentials</p>
+                <div class="wj__picks">
+                  <span>Maize meal<small>42 items</small></span>
+                  <span>Bread<small>23 items</small></span>
+                  <span>Milk<small>49 items</small></span>
+                  <span>Airtime<small>9 items</small></span>
+                </div>
+                <div class="wj__grid">
+                  <span class="wj__card"><i></i>Iwisa Maize Meal 1kg<em>Add</em></span>
+                  <span class="wj__card"><i></i>All Gold Tomato Sauce<em class="on">− 2 +</em></span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <figcaption>Walker Juniors General Dealer, Soweto</figcaption>
+        </figure>
       </div>
     </section>
 
@@ -50,37 +85,36 @@
     <section id="services" class="section">
       <div class="container">
         <p class="eyebrow">Services</p>
-        <h2>Simple pricing. No surprises.</h2>
+        <h2>Simple pricing, no surprises</h2>
         <div class="cards">
-          <article class="card reveal">
+          <article class="card">
             <h3>Starter</h3>
-            <p class="price">from R2,000</p>
+            <p class="price"><small>from</small> R2,000</p>
             <ul>
-              <li>1-page website</li>
-              <li>Contact &amp; WhatsApp button</li>
-              <li>Google Maps location</li>
-              <li>Mobile-friendly</li>
+              <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>1-page website</li>
+              <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Contact and WhatsApp button</li>
+              <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Google Maps location</li>
+              <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Mobile-friendly</li>
             </ul>
           </article>
-          <article class="card card--featured reveal">
-            <span class="tag">Most popular</span>
-            <h3>Business</h3>
-            <p class="price">from R3,500</p>
+          <article class="card card--featured">
+            <div class="card__head"><h3>Business</h3><span class="tag">Best for most shops</span></div>
+            <p class="price"><small>from</small> R3,500</p>
             <ul>
-              <li>3–5 pages</li>
-              <li>Services, gallery &amp; contact</li>
-              <li>Basic Google search setup</li>
-              <li>Mobile-friendly</li>
+              <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>3–5 pages</li>
+              <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Services, gallery and contact</li>
+              <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Basic Google search setup</li>
+              <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Mobile-friendly</li>
             </ul>
           </article>
-          <article class="card reveal">
-            <h3>Care Plan</h3>
-            <p class="price">R250 / month</p>
+          <article class="card">
+            <h3>Care plan</h3>
+            <p class="price">R250 <small>/ month</small></p>
             <ul>
-              <li>Hosting &amp; updates</li>
-              <li>Small content changes</li>
-              <li>Site kept fast &amp; secure</li>
-              <li>Cancel anytime</li>
+              <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Hosting and updates</li>
+              <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Small content changes</li>
+              <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Site kept fast and secure</li>
+              <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Cancel anytime</li>
             </ul>
           </article>
         </div>
@@ -92,27 +126,39 @@
       <div class="container">
         <p class="eyebrow">Work</p>
         <h2>Recent projects</h2>
-        <!-- Each project card links to a live demo. Add new ones by copying a card. -->
-        <div class="cards">
-          <article class="project reveal">
-            <div class="project__thumb">💇🏾‍♀️</div>
-            <h3>Salon website</h3>
-            <p>Demo concept: booking-focused site for a hair salon.</p>
-            <span class="soon">Coming soon</span>
-          </article>
-          <article class="project reveal">
-            <div class="project__thumb">🔧</div>
-            <h3>Plumber website</h3>
-            <p>Demo concept: "call now" site for an emergency plumber.</p>
-            <span class="soon">Coming soon</span>
-          </article>
-          <article class="project reveal">
-            <div class="project__thumb">🍔</div>
-            <h3>Takeaway website</h3>
-            <p>Demo concept: menu and WhatsApp-order site for a takeaway.</p>
-            <span class="soon">Coming soon</span>
-          </article>
-        </div>
+
+        <article class="feature">
+          <div class="feature__text">
+            <p class="feature__status"><span class="dot" aria-hidden="true"></span>Launching soon</p>
+            <h3>Walker Juniors General Dealer</h3>
+            <p>A click-and-collect shop for a general dealer in Molapo, Soweto. Customers pick from the shop's real stock, send the order on WhatsApp, then collect and pay at the till.</p>
+            <dl class="feature__facts">
+              <div><dt>6,300+</dt><dd>products, built from the shop's stock sheet</dd></div>
+              <div><dt>WhatsApp</dt><dd>orders go straight to the shop, no app needed</dd></div>
+              <div><dt>0</dt><dd>cookies or trackers, with a POPIA privacy page</dd></div>
+            </dl>
+          </div>
+          <div class="phone phone--sm" aria-hidden="true">
+            <div class="phone__screen wj wj--confirm">
+              <div class="wj__bar"><span class="wj__logo"><b>WJ</b>Walker Juniors</span></div>
+              <div class="wj__confirm">
+                <span class="wj__tick"><svg class="i"><use href="#i-check"/></svg></span>
+                <p class="wj__title">Order ready to send</p>
+                <p class="wj__small">Your order number is</p>
+                <p class="wj__ref">WJ-1130-4827</p>
+                <p class="wj__small">Show this number at the till when you collect</p>
+                <span class="wj__btn wj__btn--green">Send on WhatsApp</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <h3 class="concepts__title">Demo concepts in progress</h3>
+        <ul class="concepts">
+          <li><strong>Salon</strong><span>Booking-focused site for a hair salon</span><em>Coming soon</em></li>
+          <li><strong>Plumber</strong><span>"Call now" site for an emergency plumber</span><em>Coming soon</em></li>
+          <li><strong>Takeaway</strong><span>Menu and WhatsApp-order site for a takeaway</span><em>Coming soon</em></li>
+        </ul>
       </div>
     </section>
 
@@ -121,14 +167,14 @@
       <div class="container about">
         <div>
           <p class="eyebrow">About</p>
-          <h2>Hi, I'm Boipelo 👋🏾</h2>
-          <p>I'm an IT student and web developer based in Johannesburg. I help small businesses get online with clean, modern websites that work well on phones, because that's where your customers are.</p>
+          <h2>Hi, I'm Boipelo</h2>
+          <p>I'm an IT student and web developer based in Johannesburg. I help small businesses get online with websites that work well on phones, because that's where your customers are.</p>
           <p>I keep things simple: clear pricing, fast delivery, and I speak your language: English, Afrikaans or Setswana.</p>
         </div>
         <ol class="steps">
-          <li><strong>Free chat:</strong> tell me about your business.</li>
-          <li><strong>Design:</strong> I build it, and you give feedback.</li>
-          <li><strong>Launch:</strong> your site goes live within 7 days.</li>
+          <li><b aria-hidden="true">01</b><div><strong>Free chat</strong><span>Tell me about your business</span></div></li>
+          <li><b aria-hidden="true">02</b><div><strong>Design</strong><span>I build it, and you give feedback</span></div></li>
+          <li><b aria-hidden="true">03</b><div><strong>Launch</strong><span>Your site goes live within 7 days</span></div></li>
         </ol>
       </div>
     </section>
@@ -137,14 +183,14 @@
     <section id="contact" class="section section--dark">
       <div class="container contact">
         <p class="eyebrow">Contact</p>
-        <h2>Let's get your business online.</h2>
-        <p>Send a message and I'll reply within 24 hours with a free quote.</p>
+        <h2>Let's get your business online</h2>
+        <p class="contact__sub">Send a message and I'll reply within 24 hours with a free quote.</p>
         <!-- This form opens the visitor's email app with the message filled in (see script.js). -->
         <form id="contact-form" class="form">
-          <input type="text" name="name" placeholder="Your name" required>
-          <input type="text" name="business" placeholder="Business name" required>
-          <textarea name="message" rows="4" placeholder="What do you need?" required></textarea>
-          <button type="submit" class="btn">Send message</button>
+          <label>Your name<input type="text" name="name" required autocomplete="name"></label>
+          <label>Business name<input type="text" name="business" required autocomplete="organization"></label>
+          <label class="form__wide">What do you need?<textarea name="message" rows="4" required></textarea></label>
+          <button type="submit" class="btn btn--light form__wide">Send message</button>
         </form>
         <p class="contact__alt">Or email me directly: <a href="mailto:pelopilane11@gmail.com">pelopilane11@gmail.com</a></p>
       </div>
