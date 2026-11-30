@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boipelo Pilane | Web Developer in Johannesburg</title>
+  <meta name="description" content="Fast, mobile-friendly websites for Johannesburg small businesses. Ready in 7 days, from R2,000.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a href="#top" class="nav__logo">Boipelo<span>.</span></a>
+      <button class="nav__toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <nav class="nav__links">
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="btn btn--small">Get a quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <p class="eyebrow">Web developer · Johannesburg</p>
+        <h1>Websites that bring your business <span class="highlight">more customers.</span></h1>
+        <p class="hero__sub">I build fast, mobile-friendly websites for Joburg small businesses, ready in 7 days and priced for local budgets.</p>
+        <div class="hero__cta">
+          <a href="#contact" class="btn">Get a free quote</a>
+          <a href="#work" class="btn btn--ghost">See my work</a>
+        </div>
+        <ul class="hero__badges">
+          <li>⚡ 7-day delivery</li>
+          <li>📱 Mobile-first</li>
+          <li>🗣️ English · Afrikaans · Setswana</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== SERVICES / PRICING ===== -->
+    <section id="services" class="section">
+      <div class="container">
+        <p class="eyebrow">Services</p>
+        <h2>Simple pricing. No surprises.</h2>
+        <div class="cards">
+          <article class="card reveal">
+            <h3>Starter</h3>
+            <p class="price">from R2,000</p>
+            <ul>
+              <li>1-page website</li>
+              <li>Contact &amp; WhatsApp button</li>
+              <li>Google Maps location</li>
+              <li>Mobile-friendly</li>
+            </ul>
+          </article>
+          <article class="card card--featured reveal">
+            <span class="tag">Most popular</span>
+            <h3>Business</h3>
+            <p class="price">from R3,500</p>
+            <ul>
+              <li>3–5 pages</li>
+              <li>Services, gallery &amp; contact</li>
+              <li>Basic Google search setup</li>
+              <li>Mobile-friendly</li>
+            </ul>
+          </article>
+          <article class="card reveal">
+            <h3>Care Plan</h3>
+            <p class="price">R250 / month</p>
+            <ul>
+              <li>Hosting &amp; updates</li>
+              <li>Small content changes</li>
+              <li>Site kept fast &amp; secure</li>
+              <li>Cancel anytime</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== WORK ===== -->
+    <section id="work" class="section section--alt">
+      <div class="container">
+        <p class="eyebrow">Work</p>
+        <h2>Recent projects</h2>
+        <!-- Each project card links to a live demo. Add new ones by copying a card. -->
+        <div class="cards">
+          <article class="project reveal">
+            <div class="project__thumb">💇🏾‍♀️</div>
+            <h3>Salon website</h3>
+            <p>Demo concept: booking-focused site for a hair salon.</p>
+            <span class="soon">Coming soon</span>
+          </article>
+          <article class="project reveal">
+            <div class="project__thumb">🔧</div>
+            <h3>Plumber website</h3>
+            <p>Demo concept: "call now" site for an emergency plumber.</p>
+            <span class="soon">Coming soon</span>
+          </article>
+          <article class="project reveal">
+            <div class="project__thumb">🍔</div>
+            <h3>Takeaway website</h3>
+            <p>Demo concept: menu and WhatsApp-order site for a takeaway.</p>
+            <span class="soon">Coming soon</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="section">
+      <div class="container about">
+        <div>
+          <p class="eyebrow">About</p>
+          <h2>Hi, I'm Boipelo 👋🏾</h2>
+          <p>I'm an IT student and web developer based in Johannesburg. I help small businesses get online with clean, modern websites that work well on phones, because that's where your customers are.</p>
+          <p>I keep things simple: clear pricing, fast delivery, and I speak your language: English, Afrikaans or Setswana.</p>
+        </div>
+        <ol class="steps">
+          <li><strong>Free chat:</strong> tell me about your business.</li>
+          <li><strong>Design:</strong> I build it, and you give feedback.</li>
+          <li><strong>Launch:</strong> your site goes live within 7 days.</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section section--dark">
+      <div class="container contact">
+        <p class="eyebrow">Contact</p>
+        <h2>Let's get your business online.</h2>
+        <p>Send a message and I'll reply within 24 hours with a free quote.</p>
+        <!-- This form opens the visitor's email app with the message filled in (see script.js). -->
+        <form id="contact-form" class="form">
+          <input type="text" name="name" placeholder="Your name" required>
+          <input type="text" name="business" placeholder="Business name" required>
+          <textarea name="message" rows="4" placeholder="What do you need?" required></textarea>
+          <button type="submit" class="btn">Send message</button>
+        </form>
+        <p class="contact__alt">Or email me directly: <a href="mailto:pelopilane11@gmail.com">pelopilane11@gmail.com</a></p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Boipelo Pilane · Johannesburg, South Africa</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
